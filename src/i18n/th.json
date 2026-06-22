@@ -1,0 +1,87 @@
+{
+  "nav": {
+    "catalog": "เรียกดู",
+    "myQueue": "คิวของฉัน"
+  },
+  "catalog": {
+    "title": "เรียกดูรายการ",
+    "searchPlaceholder": "ค้นหาชื่อเรื่อง...",
+    "noResults": "ไม่พบผลลัพธ์",
+    "noResultsHint": "ลองปรับการค้นหาหรือตัวกรอง",
+    "loadingError": "โหลดรายการไม่สำเร็จ",
+    "networkError": "เกิดข้อผิดพลาดเครือข่าย โปรดตรวจสอบการเชื่อมต่อ",
+    "serverError": "โหลดแคตตาล็อกไม่สำเร็จ โปรดลองอีกครั้ง",
+    "empty": "ไม่มีเนื้อหาในขณะนี้",
+    "searchHistory": "การค้นหาล่าสุด",
+    "clearHistoryItem": "ลบออกจากประวัติ"
+  },
+  "filter": {
+    "label": "ประเภท",
+    "all": "ทุกประเภท"
+  },
+  "queue": {
+    "addToQueue": "เพิ่มในคิว",
+    "markWatched": "ทำเครื่องหมายว่าดูแล้ว",
+    "remove": "นำออก",
+    "updateError": "อัปเดตคิวไม่สำเร็จ การเปลี่ยนแปลงถูกยกเลิก",
+    "networkError": "เกิดข้อผิดพลาดเครือข่าย โปรดตรวจสอบการเชื่อมต่อ",
+    "serverError": "เกิดข้อผิดพลาดของเซิร์ฟเวอร์ โปรดลองอีกครั้ง",
+    "addedSuccess": "เพิ่มในคิวแล้ว",
+    "watchedSuccess": "ทำเครื่องหมายว่าดูแล้ว",
+    "removedSuccess": "นำออกจากคิวแล้ว",
+    "empty": "คิวของคุณว่างเปล่า",
+    "emptyHint": "เรียกดูรายการและเพิ่มสิ่งที่ต้องการดู",
+    "pageTitle": "คิวของฉัน",
+    "queued": "อยู่ในคิว",
+    "watched": "ดูแล้ว"
+  },
+  "user": {
+    "label": "กำลังดูในฐานะ",
+    "placeholder": "ระบุชื่อผู้ใช้",
+    "inputExample": "alice",
+    "go": "ไป",
+    "emptyError": "กรุณาระบุชื่อผู้ใช้",
+    "tooLongError": "ชื่อผู้ใช้ต้องไม่เกิน 32 ตัวอักษร",
+    "switchLabel": "เปลี่ยนผู้ใช้",
+    "recentUsers": "ล่าสุด"
+  },
+  "auth": {
+    "signin": {
+      "title": "เข้าสู่ระบบ",
+      "subtitle": "กรอกอีเมลด้านล่างเพื่อเข้าสู่ระบบ",
+      "emailLabel": "อีเมล",
+      "emailPlaceholder": "m@example.com",
+      "passwordLabel": "รหัสผ่าน",
+      "submit": "เข้าสู่ระบบ",
+      "noAccount": "ยังไม่มีบัญชี?",
+      "signupLink": "สมัครสมาชิก"
+    },
+    "signup": {
+      "title": "สร้างบัญชีใหม่",
+      "subtitle": "กรอกข้อมูลด้านล่างเพื่อสร้างบัญชี",
+      "nameLabel": "ชื่อ-นามสกุล",
+      "namePlaceholder": "สมชาย ใจดี",
+      "emailLabel": "อีเมล",
+      "emailPlaceholder": "m@example.com",
+      "emailDescription": "เราจะใช้อีเมลนี้ติดต่อคุณ และจะไม่เผยแพร่ให้ผู้อื่น",
+      "passwordLabel": "รหัสผ่าน",
+      "passwordDescription": "ต้องมีความยาวอย่างน้อย 8 ตัวอักษร",
+      "confirmPasswordLabel": "ยืนยันรหัสผ่าน",
+      "confirmPasswordDescription": "กรุณากรอกรหัสผ่านอีกครั้ง",
+      "submit": "สร้างบัญชี",
+      "hasAccount": "มีบัญชีอยู่แล้ว?",
+      "signinLink": "เข้าสู่ระบบ"
+    },
+    "locale": {
+      "switchTo": "EN",
+      "current": "TH"
+    }
+  },
+  "common": {
+    "loading": "กำลังโหลด...",
+    "retry": "ลองอีกครั้ง",
+    "close": "ปิด",
+    "confirm": "ยืนยัน",
+    "cancel": "ยกเลิก"
+  }
+}

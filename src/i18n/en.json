@@ -1,0 +1,87 @@
+{
+  "nav": {
+    "catalog": "Browse",
+    "myQueue": "My Queue"
+  },
+  "catalog": {
+    "title": "Browse Catalog",
+    "searchPlaceholder": "Search titles...",
+    "noResults": "No results found",
+    "noResultsHint": "Try adjusting your search or filter.",
+    "loadingError": "Failed to load catalog.",
+    "networkError": "Network error. Check your connection and try again.",
+    "serverError": "Failed to load catalog. Please try again later.",
+    "empty": "No content available.",
+    "searchHistory": "Recent searches",
+    "clearHistoryItem": "Remove from history"
+  },
+  "filter": {
+    "label": "Genre",
+    "all": "All Genres"
+  },
+  "queue": {
+    "addToQueue": "Add to Queue",
+    "markWatched": "Mark as Watched",
+    "remove": "Remove",
+    "updateError": "Failed to update queue. Changes have been reverted.",
+    "networkError": "Network error. Please check your connection.",
+    "serverError": "Server error. Please try again later.",
+    "addedSuccess": "Added to queue.",
+    "watchedSuccess": "Marked as watched.",
+    "removedSuccess": "Removed from queue.",
+    "empty": "Your queue is empty.",
+    "emptyHint": "Browse the catalog and add something to watch.",
+    "pageTitle": "My Queue",
+    "queued": "Queued",
+    "watched": "Watched"
+  },
+  "user": {
+    "label": "Viewing as",
+    "placeholder": "Enter username",
+    "inputExample": "alice",
+    "go": "Go",
+    "emptyError": "Username cannot be empty.",
+    "tooLongError": "Username must be 32 characters or fewer.",
+    "switchLabel": "Switch user",
+    "recentUsers": "Recent"
+  },
+  "auth": {
+    "signin": {
+      "title": "Sign in to your account",
+      "subtitle": "Enter your email below to sign in to your account",
+      "emailLabel": "Email",
+      "emailPlaceholder": "m@example.com",
+      "passwordLabel": "Password",
+      "submit": "Sign in",
+      "noAccount": "Don't have an account?",
+      "signupLink": "Sign up"
+    },
+    "signup": {
+      "title": "Create your account",
+      "subtitle": "Fill in the form below to create your account",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "John Doe",
+      "emailLabel": "Email",
+      "emailPlaceholder": "m@example.com",
+      "emailDescription": "We'll use this to contact you. We will not share your email with anyone else.",
+      "passwordLabel": "Password",
+      "passwordDescription": "Must be at least 8 characters long.",
+      "confirmPasswordLabel": "Confirm Password",
+      "confirmPasswordDescription": "Please confirm your password.",
+      "submit": "Create Account",
+      "hasAccount": "Already have an account?",
+      "signinLink": "Sign in"
+    },
+    "locale": {
+      "switchTo": "TH",
+      "current": "EN"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "retry": "Retry",
+    "close": "Close",
+    "confirm": "Confirm",
+    "cancel": "Cancel"
+  }
+}
